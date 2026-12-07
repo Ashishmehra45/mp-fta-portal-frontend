@@ -119,7 +119,7 @@ export function Header(_props: { isLandingPage?: boolean } = {}) {
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end">
                 <DropdownMenuItem asChild><Link to="/profile">Profile</Link></DropdownMenuItem>
-                <DropdownMenuItem asChild><Link to="/tariff-savings-calculator">Global Duty Calculator</Link></DropdownMenuItem>
+                {/* <DropdownMenuItem asChild><Link to="/tariff-savings-calculator">Global Duty Calculator</Link></DropdownMenuItem> */}
                 <DropdownMenuSeparator />
                 <DropdownMenuItem onClick={handleSignOut}><LogOut className="mr-2 h-4 w-4" />Sign out</DropdownMenuItem>
               </DropdownMenuContent>
